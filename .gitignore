@@ -1,0 +1,24 @@
+# Build and generated files
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.obj
+*.d
+*.log
+*.pyc
+*.pyo
+__pycache__/
+
+# ESP-IDF and project config
+sdkconfig.old
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
